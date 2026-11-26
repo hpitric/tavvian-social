@@ -1,0 +1,6 @@
+# Offentlig repo: bare mediefilene som Metricool henter (uke-mappene).
+/*
+!/.gitignore
+!/README.md
+!/uke-*/
+uke-*/tekster.md
